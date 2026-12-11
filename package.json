@@ -10,7 +10,7 @@
     "sharp": "^0.35.5",
     "tailwindcss": "^4.1.11",
     "@tailwindcss/cli": "^4.1.11",
-    "ws": "^6.2.4"
+    "ws": "^6.2.7"
   },
   "resolutions": {
     "minipass": "2.7.0"
